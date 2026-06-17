@@ -1,0 +1,73 @@
+# ===== Claves / secretos / contexto admin (NUNCA subir) =====
+*_key
+*_key.pub
+CLAUDE.md
+.secret
+.secret*
+*.secret
+# tooling/hooks de la laptop del admin (no es modpack)
+.claude/
+# ruta local de la instancia de cada jugador (la crea sync.ps1, es personal)
+.sync-target.txt
+*.pem
+*.key
+id_ed25519*
+id_rsa*
+
+# ===== Mundo (cambia cada tick, NO se versiona) =====
+world/
+world_nether/
+world_the_end/
+DIM*/
+**/playerdata/
+**/stats/
+**/advancements/
+**/region/
+**/data/
+**/poi/
+**/entities/
+session.lock
+
+# ===== Logs y crashes =====
+logs/
+crash-reports/
+*.log
+*.log.gz
+debug/
+hs_err_pid*.log
+.mixin.out/
+
+# ===== Estado del servidor / cache (por instancia) =====
+usercache.json
+usernamecache.json
+banned-players.json
+banned-ips.json
+ops.json
+whitelist.json
+.console_history
+*.dat_old
+# server.properties: solo del servidor (puede llevar secretos). Los jugadores no lo necesitan.
+server.properties
+
+# ===== Backups / temporales =====
+backups/
+*.tmp
+*.bak
+*.zip
+*.tar.gz
+
+# ===== Runtime del servidor (NO lo necesitan los jugadores) =====
+libraries/
+/*.jar
+run.sh
+run.bat
+user_jvm_args.txt
+eula.txt
+.fabric/
+versions/
+# OJO: mods/*.jar SI se versiona (es el modpack). Solo se ignora el .jar de la raiz.
+
+# ===== Notas personales en markdown (NO modpack). README.md si se versiona. =====
+*.md
+!README.md
+.obsidian/

@@ -1,0 +1,13 @@
+# client-only-mods.txt - mods que son SOLO de cliente (crashean el server si llegan a el).
+#
+# Mismo mecanismo que el repo MCserver: el server (cc-update, en el VPS) hace
+#   rsync -a --delete --exclude-from=client-only-mods.txt --delete-excluded mods/ -> server
+# asi los mods listados aqui se distribuyen a los jugadores via GitHub dentro de mods/,
+# pero NUNCA llegan al servidor.
+#
+# Sintaxis: patrones rsync relativos a mods/, uno por linea, '#' = comentario. Usa globs
+# (ej. ejemplo-*.jar) para sobrevivir cambios de version.
+#
+# Estado actual: CustomCompanions + sus 9 dependencias son TODAS both-side
+# (GeckoLib, Ars Nouveau, Curios, Epic Fight, LDLib, More Bows, MonoLib, PK-Craft, MixinExtras).
+# No hay ningun mod client-only en esta beta -> la lista esta vacia a proposito.
